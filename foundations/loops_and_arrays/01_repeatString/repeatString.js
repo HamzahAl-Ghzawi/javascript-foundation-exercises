@@ -1,12 +1,12 @@
-const repeatString = function(string, times) {
-    if (times < 0) {
-        return "ERROR";
+function repeatString(string, repeats) {
+    if (repeats < 0) {
+        return "ERROR"
     }
-    let repeatedString = "";
-    for (let i = 0; i < times; i++) {
-        repeatedString += string;
+    let repeatedStrings = "";
+    for (let i = 0; i < repeats; i++) {
+        repeatedStrings += string;
     }
-    return repeatedString;
+    return repeatedStrings
 }
 // Do not edit below this line
 module.exports = repeatString;
